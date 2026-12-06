@@ -7,7 +7,7 @@
     <link>https://www.youtube.com/@nammaspokenkannada</link>
     <language>en-in</language>
     <copyright>© 2026 Namma Spoken Kannada</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 12:01:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:09:06 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/namma-spoken-kannada-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Hands-free repeat-after-me Spoken Bengaluru Kannada audio sessions built for ORR traffic, Namma Metro rides, morning walks, and chores. Learn 42 real everyday Bengaluru phrases every Sunday — zero textbook grammar, warm caring Bengaluru friend pace.</description>
     <itunes:subtitle>Hands-free Spoken Bengaluru Kannada for your daily commute.</itunes:subtitle>
@@ -28,6 +28,43 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>A Day in Bengaluru (Spoken Kannada Story) — Week 1: Bengaluru Survival</title>
+      <description>Come along on a relaxed, hands-free Day-in-the-Life Bengaluru Sunday Story — naturally weaving this week&#x27;s phrases (plus bonus everyday lines) from morning filter coffee to an evening delivery.
+Play this in Bengaluru traffic, on a morning walk, or during chores and repeat softly with me — zero textbook grammar!
 
+• Scene 1: Morning Filter Coffee &amp; The 8 Magic Words
+• Scene 2: Catching an Auto Across Bengaluru
+• Scene 3: Plans With Friends — The Verb &#x27;Lego&#x27; Endings
+• Scene 4: Crispy Dosa &amp; Coffee at a Darshini
+• Scene 5: Fruit Stall Numbers, Money &amp; Friendly Bargaining
+• Scene 6: Apartment Gate, Security &amp; Evening Delivery
+• Scene 7: Warm Bengaluru Small Talk &amp; Full Conversation
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily Shorts &amp; weekly Sunday Bengaluru Story Podcasts!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</description>
+      <itunes:summary>Come along on a relaxed, hands-free Day-in-the-Life Bengaluru Sunday Story — naturally weaving this week&#x27;s phrases (plus bonus everyday lines) from morning filter coffee to an evening delivery.
+Play this in Bengaluru traffic, on a morning walk, or during chores and repeat softly with me — zero textbook grammar!
+
+• Scene 1: Morning Filter Coffee &amp; The 8 Magic Words
+• Scene 2: Catching an Auto Across Bengaluru
+• Scene 3: Plans With Friends — The Verb &#x27;Lego&#x27; Endings
+• Scene 4: Crispy Dosa &amp; Coffee at a Darshini
+• Scene 5: Fruit Stall Numbers, Money &amp; Friendly Bargaining
+• Scene 6: Apartment Gate, Security &amp; Evening Delivery
+• Scene 7: Warm Bengaluru Small Talk &amp; Full Conversation
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily Shorts &amp; weekly Sunday Bengaluru Story Podcasts!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/namma-spoken-kannada-podcast/releases/download/ep-week01/week01.mp3" length="8116392" type="audio/mpeg" />
+      <guid isPermaLink="false">nammaspokenkannada-week01</guid>
+      <pubDate>Sun, 06 Dec 2026 02:09:06 +0000</pubDate>
+      <itunes:duration>08:27</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
