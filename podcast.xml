@@ -7,7 +7,7 @@
     <link>https://www.youtube.com/@nammaspokenkannada</link>
     <language>en-in</language>
     <copyright>© 2026 Namma Spoken Kannada</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 02:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:08:42 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/namma-spoken-kannada-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Hands-free repeat-after-me Spoken Bengaluru Kannada story sessions built for ORR traffic, Namma Metro rides, morning walks, and chores. Relaxed everyday Bengaluru stories every Sunday — zero textbook grammar, warm caring Bengaluru friend pace.</description>
     <itunes:subtitle>Hands-free Spoken Bengaluru Kannada for your daily commute.</itunes:subtitle>
@@ -28,6 +28,44 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>Learn Spoken Bengaluru Kannada While Commuting — Week 2: Daily Life &amp; Errands</title>
+      <description>Hands-free repeat-after-me Spoken Bengaluru Kannada session for Week 2 (Daily Life &amp; Errands).
+Play this in Bengaluru traffic, on a walk, or during chores — this week&#x27;s real everyday phrases (plus bonus lines) with zero textbook grammar.
+
+• Day 8: Past Tense Shortcut (-de, -dri, -dru)
+• Day 9: Negatives Made Easy (Illa vs Alla vs Beda)
+• Day 10: Questions That Sound Local (The 6 W&#x27;s)
+• Day 11: Shopping, Groceries &amp; Fresh Produce
+• Day 12: Time, Days &amp; Scheduling
+• Day 13: Office &amp; Colleague Small Talk
+• Day 14: Week 2 Checkpoint &amp; Weekend Recap
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily 30-second Shorts &amp; weekly Sunday Commute sessions!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</description>
+      <itunes:summary>Hands-free repeat-after-me Spoken Bengaluru Kannada session for Week 2 (Daily Life &amp; Errands).
+Play this in Bengaluru traffic, on a walk, or during chores — this week&#x27;s real everyday phrases (plus bonus lines) with zero textbook grammar.
+
+• Day 8: Past Tense Shortcut (-de, -dri, -dru)
+• Day 9: Negatives Made Easy (Illa vs Alla vs Beda)
+• Day 10: Questions That Sound Local (The 6 W&#x27;s)
+• Day 11: Shopping, Groceries &amp; Fresh Produce
+• Day 12: Time, Days &amp; Scheduling
+• Day 13: Office &amp; Colleague Small Talk
+• Day 14: Week 2 Checkpoint &amp; Weekend Recap
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily 30-second Shorts &amp; weekly Sunday Commute sessions!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/namma-spoken-kannada-podcast/releases/download/ep-week02/week02.mp3" length="10222488" type="audio/mpeg" />
+      <guid isPermaLink="false">nammaspokenkannada-week02</guid>
+      <pubDate>Sun, 13 Dec 2026 02:08:42 +0000</pubDate>
+      <itunes:duration>10:39</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>A Day in Bengaluru (Spoken Kannada Story) — Week 1: Bengaluru Survival</title>
       <description>Come along on a relaxed, hands-free Day-in-the-Life Bengaluru Sunday Story — naturally weaving this week&#x27;s phrases (plus bonus everyday lines) from morning filter coffee to an evening delivery.
