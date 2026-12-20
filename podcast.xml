@@ -7,7 +7,7 @@
     <link>https://www.youtube.com/@nammaspokenkannada</link>
     <language>en-in</language>
     <copyright>© 2026 Namma Spoken Kannada</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 02:08:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:06:48 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/namma-spoken-kannada-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Hands-free repeat-after-me Spoken Bengaluru Kannada story sessions built for ORR traffic, Namma Metro rides, morning walks, and chores. Relaxed everyday Bengaluru stories every Sunday — zero textbook grammar, warm caring Bengaluru friend pace.</description>
     <itunes:subtitle>Hands-free Spoken Bengaluru Kannada for your daily commute.</itunes:subtitle>
@@ -28,6 +28,42 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>A Day in Bengaluru (Spoken Kannada Story) — Week 3: Natural Conversations</title>
+      <description>Hands-free Day-in-the-Life Bengaluru Spoken Kannada Story revising Week 3&#x27;s phrases (Natural Conversations).
+
+• Day 15: Present Continuous (-thidini / -thidira)
+• Day 16: The 6 Flow Connectors (Sounding Fluid)
+• Day 17: Can / Cannot &amp; Should / Must Not
+• Day 18: Polite Requests &amp; Softening
+• Day 19: Family, Kids &amp; Neighbors
+• Day 20: Weather, Traffic &amp; Bengaluru Small Talk
+• Day 21: Week 3 Checkpoint &amp; Neighbor/Friend Chat
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily 30-second Shorts &amp; Sunday Bengaluru Story Podcasts!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</description>
+      <itunes:summary>Hands-free Day-in-the-Life Bengaluru Spoken Kannada Story revising Week 3&#x27;s phrases (Natural Conversations).
+
+• Day 15: Present Continuous (-thidini / -thidira)
+• Day 16: The 6 Flow Connectors (Sounding Fluid)
+• Day 17: Can / Cannot &amp; Should / Must Not
+• Day 18: Polite Requests &amp; Softening
+• Day 19: Family, Kids &amp; Neighbors
+• Day 20: Weather, Traffic &amp; Bengaluru Small Talk
+• Day 21: Week 3 Checkpoint &amp; Neighbor/Friend Chat
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily 30-second Shorts &amp; Sunday Bengaluru Story Podcasts!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/namma-spoken-kannada-podcast/releases/download/ep-week03/week03.mp3" length="6251458" type="audio/mpeg" />
+      <guid isPermaLink="false">nammaspokenkannada-week03</guid>
+      <pubDate>Sun, 20 Dec 2026 02:06:48 +0000</pubDate>
+      <itunes:duration>06:31</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Learn Spoken Bengaluru Kannada While Commuting — Week 2: Daily Life &amp; Errands</title>
       <description>Hands-free repeat-after-me Spoken Bengaluru Kannada session for Week 2 (Daily Life &amp; Errands).
