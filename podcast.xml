@@ -7,7 +7,7 @@
     <link>https://www.youtube.com/@nammaspokenkannada</link>
     <language>en-in</language>
     <copyright>© 2026 Namma Spoken Kannada</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 02:06:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:07:31 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/namma-spoken-kannada-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Hands-free repeat-after-me Spoken Bengaluru Kannada story sessions built for ORR traffic, Namma Metro rides, morning walks, and chores. Relaxed everyday Bengaluru stories every Sunday — zero textbook grammar, warm caring Bengaluru friend pace.</description>
     <itunes:subtitle>Hands-free Spoken Bengaluru Kannada for your daily commute.</itunes:subtitle>
@@ -28,6 +28,42 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning" />
     </itunes:category>
+    <item>
+      <title>A Day in Bengaluru (Spoken Kannada Story) — Week 4: Sounding Like a Local</title>
+      <description>Hands-free Day-in-the-Life Bengaluru Spoken Kannada Story revising Week 4&#x27;s phrases (Sounding Like a Local).
+
+• Day 22: Conversational Fillers (Alwa, Eno, Bidi, Nodona)
+• Day 23: Fast Bengaluru Contractions (Ear Training)
+• Day 24: Health, Pharmacy &amp; Emergencies
+• Day 25: Phone Calls &amp; WhatsApp Voice Notes
+• Day 26: Giving &amp; Understanding Instructions
+• Day 27: Expressing Feelings &amp; Reactions
+• Day 28: HALFWAY MILESTONE: Month 1 Fluency Audit
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily 30-second Shorts &amp; Sunday Bengaluru Story Podcasts!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</description>
+      <itunes:summary>Hands-free Day-in-the-Life Bengaluru Spoken Kannada Story revising Week 4&#x27;s phrases (Sounding Like a Local).
+
+• Day 22: Conversational Fillers (Alwa, Eno, Bidi, Nodona)
+• Day 23: Fast Bengaluru Contractions (Ear Training)
+• Day 24: Health, Pharmacy &amp; Emergencies
+• Day 25: Phone Calls &amp; WhatsApp Voice Notes
+• Day 26: Giving &amp; Understanding Instructions
+• Day 27: Expressing Feelings &amp; Reactions
+• Day 28: HALFWAY MILESTONE: Month 1 Fluency Audit
+
+Subscribe to Namma Spoken Kannada (@nammaspokenkannada) for daily 30-second Shorts &amp; Sunday Bengaluru Story Podcasts!
+
+#NammaSpokenKannada #LearnKannada #SpokenKannada #Bengaluru #KannadaPodcast</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/namma-spoken-kannada-podcast/releases/download/ep-week04/week04.mp3" length="6703690" type="audio/mpeg" />
+      <guid isPermaLink="false">nammaspokenkannada-week04</guid>
+      <pubDate>Sun, 27 Dec 2026 02:07:31 +0000</pubDate>
+      <itunes:duration>06:59</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>A Day in Bengaluru (Spoken Kannada Story) — Week 3: Natural Conversations</title>
       <description>Hands-free Day-in-the-Life Bengaluru Spoken Kannada Story revising Week 3&#x27;s phrases (Natural Conversations).
